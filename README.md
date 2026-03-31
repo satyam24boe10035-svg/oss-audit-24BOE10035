@@ -10,7 +10,7 @@
 |---|---|
 | **Name** | Satyam Kumar |
 | **Roll Number** | 24BOE10035 |
-| **Slot** | F11 |
+| **Slot** | E11 |
 | **Date of Submission** | 31/03/2026 |
 
 ---
